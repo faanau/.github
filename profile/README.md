@@ -5,6 +5,15 @@ analysis for English-speaking learners of Japanese. The Japanese original,
 the official English edition, and an honest account of what moves between
 them.
 
+### Open data
+
+**[yojijukugo-db](https://github.com/faanau/yojijukugo-db)** · [browse](https://faanau.github.io/yojijukugo-db/)
+
+All 1,840 Japanese four-character idioms (四字熟語) from JMdict, normalised
+and joined to KANJIDIC2, with a self-contained demo browser. Built because
+we needed it and could not find it as a dataset; released because there is
+no reason it should stay private.
+
 ### Open source
 
 We maintain the tools our own site depends on. That is the whole basis on
